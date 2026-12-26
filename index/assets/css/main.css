@@ -3561,8 +3561,8 @@ input, select, textarea {
 
 	.video-embed iframe {
 		display: block;
-		margin-left: auto;
-		width: 50%;
+		margin: 1rem 0 0;
+		width: 100%;
 	}
 
 	@media screen and (max-width: 736px) {
